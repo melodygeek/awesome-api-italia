@@ -126,6 +126,7 @@
 ### Partite IVA e Codici Fiscali
 
 - 🔑 [Openapi.com — VAT / Codice Fiscale Check](https://console.openapi.com/apis/trust/info) — Verifica P.IVA, codice fiscale, e corrispondenza tra i due. Include check di esistenza nel registro tributario.
+- 💰 🔑 📄 [TrustComponent VAT Checker](https://docs.trustcomponent.com/api/tax-validation/) — Verifica tramite VIES la validità di partite IVA italiane e di altri paesi UE, singolarmente o in gruppo. Chiave API richiesta, 100 verifiche al mese nel piano gratuito
 - [vat-validation (npm)](https://www.npmjs.com/package/vat-validation) — Libreria open source per validazione P.IVA italiana e EU lato client.
 - [codicefiscale (npm)](https://www.npmjs.com/package/codicefiscale) — Generazione e validazione codice fiscale italiano secondo algoritmo MEF.
 - [python-codicefiscale](https://github.com/fabiocaccamo/python-codicefiscale) — Implementazione Python completa dell'algoritmo codice fiscale.
